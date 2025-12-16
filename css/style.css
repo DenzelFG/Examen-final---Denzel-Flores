@@ -1,0 +1,176 @@
+body{
+	
+}
+:root{
+	--color-negro:#2D2D2D;
+	--colo-contenido:#898989;
+	--color-verde:#72b529;
+	--fondo-gris:#FAFAFA;
+	--fondo-clients:#F7F7F7;
+	--fondo-footer:#2c2e2e;
+	--color-footer:#888888;
+	--menu-hover:#2293D7;
+}
+header{
+	background-color: #fff;
+	padding: 20px 0;
+}
+footer{
+	background-color: var(--fondo-footer);
+	color: var(--color-footer);
+	padding: 20px 0;
+	text-align: center;
+	font-size: 13px;
+}
+
+
+#cta{
+	background-color: #72b529;
+	color: #FFF;
+	padding: 50px 0;
+	text-align: center;
+}
+#cta h2{
+	display: inline;
+	font-size: 20px;
+	letter-spacing: 1px;
+	margin-right: 20px;
+	margin-bottom: 0;
+  	vertical-align: middle;
+}
+#cta .btn{
+	font-size: 13px;
+	border-width: 2px;
+  	border-color: #ffffff;
+	background-color: transparent;
+	padding: 10px 20px;
+	color: #fff;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+	font-weight: 400;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+}
+
+#about p{
+	text-align: center;
+}
+
+#testimonial{
+	position: relative;
+  width: 100%;
+  min-height: 100vh;
+  padding: 100px 20px;
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+              url("../img/oshine-testi.jpeg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #FFFFFF;
+}
+
+.seccion-hero {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  padding: 100px 20px;
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+              url("../img/hero_oshine_v6.jpeg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.titulo-hero {
+  font-size: 48px;
+  font-weight: 800;
+  margin-bottom: 20px;
+  color: #FFFFFF;
+}
+
+.texto-hero {
+  max-width: 700px;
+  margin: 0 auto 24px;
+  color: #FFFFFF;
+  text-align: start;
+}
+.titulo-verde{
+  max-width: 700px;
+  margin: 0 auto 24px;
+  color:#72b529;
+  text-align: start;
+}
+
+.texto-verde{
+  color:#72b529;
+}
+
+.acciones-hero .btn {
+  margin: 0 8px;
+  border-radius: 30px;
+  padding: 12px 24px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+}
+
+/* About */
+.seccion-about {
+  background: url('../img/about-bg.jpg') center/cover no-repeat;
+  padding: 80px 20px;
+}
+
+.seccion-about .titulo-seccion {
+  color: var(--color-blanco);
+}
+
+.seccion-about .texto {
+  color: var(--color-blanco);
+  max-width: 800px;      
+  margin-bottom: 16px;
+  font-size: 16px;        
+  line-height: 1.6;       
+}
+
+.seccion-servicios {
+  background: var(--fondo-gris);
+  padding: 80px 20px;
+}
+
+.categoria {
+  background: var(--color-blanco);
+  padding: 30px 20px;
+  margin-bottom: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.icono-categoria {
+  font-size: 40px;
+  color: var(--color-verde);
+  margin-bottom: 15px;
+}
+
+.titulo-categoria {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-negro);
+  margin-bottom: 10px;
+}
+
+.categoria .texto {
+  font-family: 'Roboto', sans-serif;
+  font-size: 15px;
+  color: var(--colo-contenido);
+  line-height: 1.6;
+}
+
+
+
+
